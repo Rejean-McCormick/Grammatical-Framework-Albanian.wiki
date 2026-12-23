@@ -1,5 +1,9 @@
 # Certification and Release
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The source campaign consists of 50 core scenarios/500 cases plus two lexical smoke scenarios: 39 DictSqi and 33 MorphoDictSqi cases. Three additional probes M0031–M0033 are included regardless of review status. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## A full compile is not a full linguistic certification
 
 The repository's canonical release policy distinguishes:

@@ -1,5 +1,11 @@
 # Albanian (Sqi) Resource Grammar Library
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The C10 source inventory now accounts for 572 source cases across 52 required scripts; the historical 51/52 checkpoint has not been superseded by a verified pass.
+>
+> **Version/scope: ** Source-locked RGL candidate; not linguistically certified. See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 Welcome to the **Albanian RGL** project wiki. This repository develops Albanian-language morphology, syntax, lexical resources, and public interfaces for [Grammatical Framework](https://www.grammaticalframework.org/) (GF).
 
 The project aims for broad Resource Grammar Library compatibility while maintaining analyses and forms grounded in **Albanian** evidence. It is not simply an English grammar with Albanian strings.

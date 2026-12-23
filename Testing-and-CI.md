@@ -1,5 +1,9 @@
 # Testing and CI
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The new probes require external Wordbench/C10 review, and C0369 remains a separate open linguistic issue. A source census is not an executed scenario count or review decision. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Validation layers
 
 The project separates **A. structural**, **B. behavioral**, and **C. linguistic** evidence. These layers are not interchangeable.

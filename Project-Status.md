@@ -1,5 +1,9 @@
 # Project Status — R09 Stabilization Checkpoint
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The 2 November 58/58 structural and 51/52 required behavioral results remain historical. Initial lexical golds are absent by design; successful GF output never promotes a gold. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 **Checkpoint date:** 2 November 2026 (UTC run finish).  
 **Record:** GF Wordbench `run_20261102_014442`.  
 **Compiler:** GF 3.12; Wordbench 1.4.0; Diagnostic + Strict.
